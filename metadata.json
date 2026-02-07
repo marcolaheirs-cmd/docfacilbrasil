@@ -1,0 +1,16 @@
+{
+  "name": "DocFácil Brasil",
+  "short_name": "DocFácil",
+  "description": "Gerador de Recibos, Contratos e Relatórios MEI. Ferramenta gratuita e profissional para o empreendedor brasileiro.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/281/281760.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

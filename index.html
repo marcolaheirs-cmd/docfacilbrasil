@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocFácil Brasil - Gerador de Documentos Profissionais e Relatórios MEI</title>
+    
+    <meta name="description" content="Gere recibos, contratos, notas promissórias e relatórios mensais MEI gratuitamente. Documentos profissionais com sua logo, seguros e prontos para imprimir.">
+    <meta name="keywords" content="gerador de recibo, recibo online, relatório mensal mei, nota promissória, contrato de serviço, gerador de documentos, mei, autônomo">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="DocFácil Brasil - Documentos em Segundos">
+    <meta property="og:description" content="A ferramenta essencial para MEIs e autônomos brasileiros. 100% gratuito e seguro.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=1000&auto=format&fit=crop">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        html { scroll-padding-top: 5rem; }
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        
+        @media print {
+            @page { size: A4; margin: 0; }
+            .no-print { display: none !important; }
+            body { background: white !important; padding: 0 !important; margin: 0 !important; }
+            .document-preview { 
+                box-shadow: none !important; 
+                border: none !important; 
+                padding: 1.5cm !important;
+                width: 210mm !important;
+                min-height: 297mm !important;
+                margin: 0 !important;
+                background: white !important;
+                position: absolute !important;
+                top: 0 !important;
+                left: 0 !important;
+            }
+        }
+
+        /* Animação suave para o popup LGPD */
+        .lgpd-enter { transform: translateY(100%); }
+        .lgpd-active { transform: translateY(0); transition: transform 0.5s ease-out; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.3"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="text-slate-900 overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
